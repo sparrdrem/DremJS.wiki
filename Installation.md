@@ -15,3 +15,6 @@ If you want to access DremJS from the outside world, allow port 8000 on your rou
 
 ### Step 4
 Start your server. If all goes well, DremJS will start when you go to your ip (example: 128.0.0.1:8000)
+
+# DremJS Updates Frequently
+Because DremJS updates very frequently, you may want to also know how to [update](https://github.com/sparrdrem/DremJS/wiki/Updating) it.
