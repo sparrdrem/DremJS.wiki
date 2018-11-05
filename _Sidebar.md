@@ -1,0 +1,2 @@
+### We can use your help!
+Any bugs you encounter should be reported at our [Git Reports Page](https://gitreports.com/issue/SamParisot/DremJS). Help is greatly appreciated! If you have an idea for something that should be added to DremJS, go to our [issues page](https://github.com/sparrdrem/DremJS/issues) and give it an "enhancement" label. Thank you!
