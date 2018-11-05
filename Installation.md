@@ -5,7 +5,10 @@
 Go to the repository and click "Clone or Download". From here, you will then click "Download ZIP".
 
 ### Step 1.1
-If you do not already have MiniWeb, please download it [here.](https://sourceforge.net/projects/miniweb/) MiniWeb is an HTTP server for Windows (since Windows doesn't support Apache2). If you have Linux feel free to use Apache2 instead.
+If you do not already have MiniWeb, please download it [here.](https://sourceforge.net/projects/miniweb/) MiniWeb is an HTTP server for Windows. This is recommended since Windows doesn't support Apache2. If you have Linux feel free to use Apache2 instead.
+
+**_NOTE (BUG): If you use the MiniWeb solution, then the 404 Crash Handler will be unable to run. We are currently trying to find a workaround to this_**
+
 
 ### Step 2
 Remove the index.htm and icon.ico _<verify>_ files inside the MiniWeb folder. Then, copy all the files inside the DremJS ZIP file.
