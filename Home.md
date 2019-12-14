@@ -12,8 +12,6 @@ It's free and completly hosted on GitHub. No more building needed!!!
 Just download it and upload it to your own web server.
 DremJS is open source and licensed under the terms of the GNU General Public License v3. Just give credit for the original source code and don't pretend it's made by you.
 
-There's no need for JQuery!!! JQuery is already embedded in DremJS.
-
 Alternatively, you can fork this repository and go to the following site after setting up GitHub pages:
 <code>yourusername.github.io/DremJS</code>
 However, this is depreciated as updating and installing apps is much harder.
