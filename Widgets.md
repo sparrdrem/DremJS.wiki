@@ -7,7 +7,7 @@ Widgets can be made by creating a directory inside the `widgets/` folder in the 
 
 ## How can I enable a widget?
 Step 1: Open the `Widgets Settings` application.
-![](https://i.imgur.com/oHzY6mD.png)
+![](https://i.imgur.com/oHzY6mD.png)<br />
 Step 2: Type in the widget you want and press `Add Widget`.
-![](https://i.imgur.com/lze2mXo.png)
+![](https://i.imgur.com/lze2mXo.png)<br />
 Step 3: Restart DremJS.
